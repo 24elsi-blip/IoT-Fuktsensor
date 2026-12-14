@@ -4,7 +4,7 @@
 $host   = 'localhost';         // ofta 'localhost'
 $db     = '24abcd';       // DATABAS NAMNET HÄR (phpmyadmin använde jag)
 $user   = '24abcd';     // ANVÄNDARNAMNET TILL DATABAS HÄR
-$pass   = 'DITTLÖSENORD';        // Lösernord till databas här
+$pass   = getenv('DB_PASSWORD') ?: 'ADD_YOUR_DATABASE_PASSWORD_HERE';        // Lösernord till databas här
 
 // Namn på tabell där vi lagrar fukt
 $table  = 'fuktdata';          // skapa denna tabell i phpMyAdmin
